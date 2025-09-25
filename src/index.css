@@ -1,0 +1,177 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Canteen Food Ordering System Design Tokens */
+    --background: 0 0% 96.1%;
+    --foreground: 210 78% 22.4%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 78% 22.4%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 78% 22.4%;
+
+    /* Teal Primary - #00BFA6 */
+    --primary: 170 100% 37.5%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Deep Blue Secondary - #0D3B66 */
+    --secondary: 210 78% 22.4%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Soft Grey Muted - #F5F5F5 */
+    --muted: 0 0% 96.1%;
+    --muted-foreground: 210 20% 45%;
+
+    /* Orange Accent - #FF7A00 */
+    --accent: 29 100% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 88%;
+    --input: 0 0% 88%;
+    --ring: 170 100% 37.5%;
+
+    /* Enhanced Design Tokens for Canteen System */
+    --teal: 170 100% 37.5%;
+    --teal-light: 170 50% 85%;
+    --teal-dark: 170 100% 25%;
+    --deep-blue: 210 78% 22.4%;
+    --soft-grey: 0 0% 96.1%;
+    --orange: 29 100% 50%;
+    --orange-light: 29 100% 90%;
+    --orange-dark: 29 100% 35%;
+    
+    /* Dynamic Color Palette */
+    --purple: 270 95% 60%;
+    --purple-light: 270 100% 95%;
+    --pink: 330 85% 65%;
+    --pink-light: 330 100% 95%;
+    --indigo: 240 100% 60%;
+    --indigo-light: 240 100% 95%;
+    --emerald: 160 85% 45%;
+    --emerald-light: 160 100% 95%;
+    
+    /* Status Colors */
+    --success: 120 60% 50%;
+    --success-light: 120 60% 95%;
+    --warning: 45 100% 60%;
+    --warning-light: 45 100% 95%;
+    --info: 200 100% 60%;
+    --info-light: 200 100% 95%;
+    --error: 0 70% 55%;
+    --error-light: 0 70% 95%;
+    
+    /* Food Tags with Enhanced Colors */
+    --veg: 120 60% 50%;
+    --veg-light: 120 60% 95%;
+    --non-veg: 0 70% 55%;
+    --non-veg-light: 0 70% 95%;
+    --spicy: 15 90% 55%;
+    --spicy-light: 15 90% 95%;
+    --healthy: 120 50% 40%;
+    --healthy-light: 120 50% 95%;
+    
+    /* Dynamic Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(170 100% 37.5%), hsl(170 80% 45%));
+    --gradient-secondary: linear-gradient(135deg, hsl(210 78% 22.4%), hsl(220 85% 35%));
+    --gradient-accent: linear-gradient(135deg, hsl(29 100% 50%), hsl(35 100% 60%));
+    --gradient-success: linear-gradient(135deg, hsl(120 60% 50%), hsl(140 70% 55%));
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%), hsl(0 0% 98%));
+    --gradient-card-hover: linear-gradient(180deg, hsl(0 0% 98%), hsl(0 0% 95%));
+    --gradient-hero: linear-gradient(135deg, hsl(170 100% 37.5%) 0%, hsl(210 78% 22.4%) 50%, hsl(29 100% 50%) 100%);
+    --gradient-food: linear-gradient(45deg, hsl(170 100% 37.5%), hsl(120 60% 50%));
+    --gradient-dessert: linear-gradient(45deg, hsl(330 85% 65%), hsl(270 95% 60%));
+    --gradient-drink: linear-gradient(45deg, hsl(200 100% 60%), hsl(240 100% 60%));
+    
+    /* Enhanced Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(0 0% 0% / 0.05);
+    --shadow: 0 1px 3px 0 hsl(0 0% 0% / 0.1), 0 1px 2px -1px hsl(0 0% 0% / 0.1);
+    --shadow-md: 0 4px 6px -1px hsl(0 0% 0% / 0.1), 0 2px 4px -2px hsl(0 0% 0% / 0.1);
+    --shadow-lg: 0 10px 15px -3px hsl(0 0% 0% / 0.1), 0 4px 6px -4px hsl(0 0% 0% / 0.1);
+    --shadow-xl: 0 20px 25px -5px hsl(0 0% 0% / 0.1), 0 8px 10px -6px hsl(0 0% 0% / 0.1);
+    --shadow-glow: 0 0 0 1px hsl(170 100% 37.5% / 0.3), 0 0 20px hsl(170 100% 37.5% / 0.2);
+    --shadow-colored: 0 10px 30px -10px hsl(170 100% 37.5% / 0.3);
+    
+    /* Interactive States */
+    --hover-scale: 1.02;
+    --active-scale: 0.98;
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
